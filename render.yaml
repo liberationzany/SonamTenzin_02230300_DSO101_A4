@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: dso101-a4-flask
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    autoDeploy: true
+    branch: main
