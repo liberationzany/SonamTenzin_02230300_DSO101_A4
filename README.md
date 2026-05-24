@@ -85,7 +85,7 @@ gunicorn app:app
 
 ## Live App URL
 
-TODO: Add Render live URL
+https://sonamtenzin-02230300-dso101-a4.onrender.com
 
 ## GitHub Repo
 
