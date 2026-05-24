@@ -111,4 +111,4 @@ Paste screenshot here:
 
 Paste screenshot here:
 
-TODO: Add live app screenshot
+![Live App](./screenshots/liveapp.png)
