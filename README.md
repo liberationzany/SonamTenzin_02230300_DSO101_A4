@@ -97,18 +97,18 @@ https://github.com/liberationzany/SonamTenzin_02230300_DSO101_A4.git
 
 Paste screenshot here:
 
-![GitHub Actions Success](./screenshots/github-actions-success.svg)
+![GitHub Actions Success](./screenshots/githubactions.png)
 
 
 ### Test Output
 
 Paste screenshot here:
 
-![Test Output](./screenshots/test-output.svg)
+![Test Output](./screenshots/testpassed.png)
 
 
 ### Live App Page
 
 Paste screenshot here:
 
-![Live App](./screenshots/live-app.svg)
+TODO: Add live app screenshot
